@@ -1,0 +1,10 @@
+{
+  "name": "job-queue-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "server": "npm start --prefix server",
+    "frontend": "npm run dev --prefix frontend",
+    "dev": "npx -y concurrently \"npm run server\" \"npm run frontend\""
+  }
+}
